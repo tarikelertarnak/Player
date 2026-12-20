@@ -332,3 +332,5 @@ export default {
   'track.delete': 'Delete',
   'track.clear': 'Clear',
 };
+
+// pair-extraordinaire collaboration marker
