@@ -24,3 +24,5 @@ export function useIsTouchDevice() {
 
   return isTouch;
 }
+
+// pair-extraordinaire collaboration marker
