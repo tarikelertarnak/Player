@@ -52,3 +52,5 @@ if (!window.electronAPI) {
 
 // Export for use in React
 export { isCapacitor, platform };
+
+// pair-extraordinaire collaboration marker
