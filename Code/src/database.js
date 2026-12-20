@@ -457,3 +457,5 @@ module.exports = {
     if (db) { db.close(); db = null; }
   }
 };
+
+// pair-extraordinaire collaboration marker
