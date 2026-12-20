@@ -172,3 +172,5 @@ export function ipcOn(channel, callback) {
   }
   return () => {};
 }
+
+// pair-extraordinaire collaboration marker
