@@ -86,3 +86,5 @@ export function parseLRC(lrcText) {
 
   return cues;
 }
+
+// pair-extraordinaire collaboration marker
