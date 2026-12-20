@@ -38,3 +38,5 @@ describe('useIsTouchDevice', () => {
     expect(matchMediaListeners.length).toBe(1);
   });
 });
+
+// pair-extraordinaire collaboration marker
