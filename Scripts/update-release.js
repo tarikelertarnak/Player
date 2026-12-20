@@ -155,3 +155,5 @@ function patch(method, path, body) {
     process.exit(1);
   }
 })();
+
+// pair-extraordinaire collaboration marker
