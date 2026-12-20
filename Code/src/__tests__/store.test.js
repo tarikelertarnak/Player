@@ -213,3 +213,5 @@ describe('store', () => {
     expect(useStore.getState().perTrackPresets).toEqual({});
   });
 });
+
+// pair-extraordinaire collaboration marker
