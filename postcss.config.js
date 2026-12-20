@@ -4,3 +4,5 @@ module.exports = {
     autoprefixer: {},
   },
 }
+
+// pair-extraordinaire collaboration marker
