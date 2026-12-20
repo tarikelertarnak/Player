@@ -46,3 +46,5 @@ if (typeof globalThis.window !== 'undefined') {
   globalThis.window.require = () => null;
   globalThis.window.Capacitor = undefined;
 }
+
+// pair-extraordinaire collaboration marker
