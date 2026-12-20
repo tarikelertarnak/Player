@@ -70,3 +70,5 @@ self.addEventListener('fetch', (event) => {
       })
   );
 });
+
+// pair-extraordinaire collaboration marker
