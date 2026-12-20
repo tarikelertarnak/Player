@@ -20,3 +20,5 @@ ipcMain.handle('add-music-prompt', async (event, filePath) => {
     remember: result.checkboxChecked
   };
 });
+
+// pair-extraordinaire collaboration marker
