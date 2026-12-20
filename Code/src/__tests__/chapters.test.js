@@ -56,3 +56,5 @@ describe('generateChapters', () => {
     expect(last.time).toBe(180);
   });
 });
+
+// pair-extraordinaire collaboration marker
