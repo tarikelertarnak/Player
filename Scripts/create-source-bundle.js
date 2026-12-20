@@ -103,3 +103,5 @@ try {
 } finally {
   rmrf(STAGE);
 }
+
+// pair-extraordinaire collaboration marker
