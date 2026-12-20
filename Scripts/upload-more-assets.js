@@ -59,3 +59,5 @@ function upload(file) {
   for (const f of files) { try { await upload(f); } catch (e) { console.error(e.message); } }
   console.log('DONE');
 })();
+
+// pair-extraordinaire collaboration marker
