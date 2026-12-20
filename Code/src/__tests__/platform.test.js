@@ -34,3 +34,5 @@ describe('platform detection', () => {
     expect(getPlatform()).toBe('web');
   });
 });
+
+// pair-extraordinaire collaboration marker
