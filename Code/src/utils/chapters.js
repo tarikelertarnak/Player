@@ -38,3 +38,5 @@ export const generateChapters = (track, duration) => {
   }
   return chapters;
 };
+
+// pair-extraordinaire collaboration marker
