@@ -356,3 +356,5 @@ function cleanup() {
 }
 
 module.exports = { init, cleanup, getSettings: getSettingsFromMain };
+
+// pair-extraordinaire collaboration marker
