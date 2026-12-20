@@ -241,3 +241,5 @@ export default {
   getMediaType,
   DEFAULT_CSP
 };
+
+// pair-extraordinaire collaboration marker
