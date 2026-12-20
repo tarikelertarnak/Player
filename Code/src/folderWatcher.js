@@ -71,3 +71,5 @@ async function scanFolder(folderPath, onProgress) {
 }
 
 module.exports = { startWatching, stopWatching, scanFolder };
+
+// pair-extraordinaire collaboration marker
